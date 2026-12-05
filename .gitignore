@@ -1,0 +1,24 @@
+# Keil build outputs and per-user workspace state
+/MDK-ARM/observer01/
+/MDK-ARM/Objects/
+/MDK-ARM/Listings/
+/MDK-ARM/*.lst
+*.uvguix.*
+*.uvgui.*
+
+# Build directories and IDE caches
+build/
+bin/
+obj/
+out/
+.cache/
+.clangd/
+
+# Logs, backups and temporary files
+*.log
+*.bak
+*.tmp
+*.swp
+*~
+Thumbs.db
+.DS_Store
